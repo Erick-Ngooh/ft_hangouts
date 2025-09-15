@@ -1,0 +1,5 @@
+feat(scope): short imperative subject
+
+Detailed body explaining the what/why. Wrap at ~72 characters per line.
+
+Closes #123
